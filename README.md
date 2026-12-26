@@ -329,6 +329,8 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
     - Open-source endpoint detection engine for Windows and Linux that scans executables with YARA on process creation and combines results with Sigma and IOC detections.
 * [VirusTotalTools](https://github.com/silascutler/VirusTotalTools)
     - Tools for checking samples against Virus Total, including VT_RuleMGR, for managing threat hunting YARA rules.
+* [ShellHunt-Pro](https://github.com/zohaibanwar77/ShellHunt-Pro)
+  - Defensive multi-language web shell scanner with built-in and importable YARA-style rules, AST taint analysis and file integrity monitoring.
 * [shotgunyara](https://github.com/darienhuss/shotgunyara)
     - Given a string, create 255 xor encoded versions of that string as a YARA rule.
 * [spyre](https://github.com/spyre-project/spyre)
