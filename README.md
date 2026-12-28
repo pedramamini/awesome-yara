@@ -464,6 +464,8 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
 
 * [Hybrid Analysis YARA Search](https://www.hybrid-analysis.com/yara-search)
     - YARA search / hunting from CrowdStrike / Hybrid Analysis, powered by Falcon MalQuery.
+* [InfoSecKit](https://www.infoseckit.com/yaratester)
+    - Free YARA generator and tester in the browser, using the official YARA-X engine. Shows which part of a condition failed and which strings are missing.
 * [InQuest Labs](https://labs.inquest.net) :sparkles: :gem:
     -  See the YARA section for helper routines to convert regular expressions to match on base64 encoded strings, conver strings to sequences of uint() lookups, and more.
 * [Koodous](https://koodous.com/)
